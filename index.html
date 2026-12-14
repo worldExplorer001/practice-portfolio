@@ -19,10 +19,21 @@
     <title>个人技术实践与探索档案｜匿名版</title>
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
     <link rel="manifest" href="./site.webmanifest" />
-    <link rel="stylesheet" href="./styles.css" />
     <script>
       document.documentElement.classList.add("js");
+      (() => {
+        try {
+          const saved = localStorage.getItem("practice-theme");
+          const preferred = window.matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light";
+          document.documentElement.dataset.theme = saved || preferred;
+        } catch {
+          document.documentElement.dataset.theme = "light";
+        }
+      })();
     </script>
+    <link rel="stylesheet" href="./styles.css" />
     <script src="./script.js" defer></script>
   </head>
   <body>
@@ -43,6 +54,22 @@
           <a href="#resume" data-nav-link>在线简历</a>
           <a href="#about" data-nav-link>关于我</a>
         </nav>
+        <button
+          class="theme-toggle"
+          type="button"
+          aria-label="切换到深色模式"
+          title="切换到深色模式"
+          aria-pressed="false"
+          data-theme-toggle
+        >
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 15.3A8.5 8.5 0 0 1 8.7 4 8.5 8.5 0 1 0 20 15.3Z" />
+          </svg>
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2 12h2.5M19.5 12H22M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" />
+          </svg>
+        </button>
         <a class="header-download" href="./assets/personal-resume-anonymized.pdf" download>
           <span>下载简历</span>
           <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9M6.5 8.5 10 12l3.5-3.5M4 15.5h12" /></svg>
@@ -714,7 +741,7 @@
         <div class="container">
           <header class="section-head reveal">
             <p class="section-eyebrow">匿名简历与下载</p>
-            <h2>表格看过程，简历看能力。</h2>
+            <h2>简历预览与下载</h2>
             <p class="section-subtitle">左边是匿名简历预览，右边是下载入口。姓名、联系方式、学校、单位、具体项目名称和精确任职时间均已移除。</p>
           </header>
 

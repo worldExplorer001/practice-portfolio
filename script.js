@@ -9,6 +9,48 @@
   const header = document.querySelector("[data-header]");
   const menuToggle = document.querySelector("[data-menu-toggle]");
   const mobileMenu = document.querySelector("[data-mobile-menu]");
+  const themeToggle = document.querySelector("[data-theme-toggle]");
+
+  /* Theme */
+  const updateThemeButton = () => {
+    if (!themeToggle) return;
+    const isDark = document.documentElement.dataset.theme === "dark";
+    const label = isDark ? "切换到浅色模式" : "切换到深色模式";
+    themeToggle.setAttribute("aria-label", label);
+    themeToggle.setAttribute("title", label);
+    themeToggle.setAttribute("aria-pressed", String(isDark));
+  };
+
+  const applyTheme = (theme, persist = false) => {
+    document.documentElement.dataset.theme = theme;
+    document.documentElement.style.colorScheme = theme;
+    updateThemeButton();
+    if (!persist) return;
+    try {
+      localStorage.setItem("practice-theme", theme);
+    } catch {
+      /* The selected theme still applies for this page view. */
+    }
+  };
+
+  updateThemeButton();
+  themeToggle?.addEventListener("click", () => {
+    const current = document.documentElement.dataset.theme;
+    applyTheme(current === "dark" ? "light" : "dark", true);
+  });
+
+  if ("matchMedia" in window) {
+    const colorPreference = window.matchMedia("(prefers-color-scheme: dark)");
+    colorPreference.addEventListener?.("change", (event) => {
+      let hasSavedTheme = false;
+      try {
+        hasSavedTheme = Boolean(localStorage.getItem("practice-theme"));
+      } catch {
+        hasSavedTheme = false;
+      }
+      if (!hasSavedTheme) applyTheme(event.matches ? "dark" : "light");
+    });
+  }
 
   /* Sticky header */
   const updateHeader = () => {
