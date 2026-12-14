@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="匿名化的个人技术实践与探索档案：记录电脑系统、跨设备数据、自动化与 AI、软件开发和产品设计中的真实问题、行动、验证与结果。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="把复杂的数字环境，做得简单好用" />
+    <meta
+      property="og:description"
+      content="匿名化的工作经历、项目实践、技术探索和可下载的个人简历。"
+    />
+    <meta property="og:image" content="./assets/og-cover.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>个人技术实践与探索档案｜匿名版</title>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="site-header" data-header>
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="返回首页">
+          <span class="brand-logo" aria-hidden="true">
+            <i></i><i></i><i></i><i></i>
+          </span>
+          <span class="brand-name">实践档案</span>
+        </a>
+        <nav class="desktop-nav" aria-label="主导航">
+          <a href="#features" data-nav-link>实践记录</a>
+          <a href="#work" data-nav-link>工作与项目</a>
+          <a href="#scope" data-nav-link>实践索引</a>
+          <a href="#resume" data-nav-link>在线简历</a>
+          <a href="#about" data-nav-link>关于我</a>
+        </nav>
+        <a class="header-download" href="./assets/personal-resume-anonymized.pdf" download>
+          <span>下载简历</span>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9M6.5 8.5 10 12l3.5-3.5M4 15.5h12" /></svg>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="打开导航菜单"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          data-menu-toggle
+        >
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" data-mobile-menu aria-hidden="true">
+      <nav aria-label="移动端导航">
+        <a href="#features"><span>01</span>实践记录</a>
+        <a href="#work"><span>02</span>工作与项目</a>
+        <a href="#scope"><span>03</span>实践索引</a>
+        <a href="#resume"><span>04</span>在线简历</a>
+        <a href="#about"><span>05</span>关于我</a>
+      </nav>
+      <a class="mobile-download" href="./assets/personal-resume-anonymized.pdf" download>下载匿名简历 PDF ↗</a>
+    </div>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <div class="container hero-copy">
+          <p class="hero-kicker reveal"><i aria-hidden="true"></i>匿名展示 · 仅保留专业经历与实践内容</p>
+          <h1 id="hero-title" class="reveal">
+            <span class="title-line">把问题弄清楚，</span>
+            <span class="title-line title-blue">再把事情做好。</span>
+          </h1>
+          <p class="hero-lead reveal">
+            我有金融业务系统开发经历，也长期实践电脑设备、跨设备数据、自动化与 AI。这里隐去姓名、联系方式、学校、单位和具体项目名称，只保留问题、判断、实际动作与结果。
+          </p>
+          <div class="hero-actions reveal">
+            <a class="button button-primary" href="./assets/personal-resume-anonymized.pdf" download>
+              下载匿名简历
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9M6.5 8.5 10 12l3.5-3.5M4 15.5h12" /></svg>
+            </a>
+            <a class="button button-outline" href="#privacy">查看隐私说明</a>
+          </div>
+        </div>
+
+        <div class="container hero-product reveal">
+          <div class="hero-glow" aria-hidden="true"></div>
+          <div class="product-window" aria-label="个人数字环境控制台概念界面">
+            <div class="window-topbar">
+              <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="window-title">
+                <span>Practice Log</span>
+                <small>匿名展示 · 实践记录台</small>
+              </div>
+              <div class="window-actions" aria-hidden="true">
+                <span class="sync-state"><i></i> 本机运行中</span>
+                <span class="window-avatar">ME</span>
+              </div>
+            </div>
+
+            <div class="window-layout">
+              <aside class="app-sidebar" aria-hidden="true">
+                <div class="app-brand"><span>P</span><strong>实践台账</strong></div>
+                <nav>
+                  <a class="is-active" href="#"><svg viewBox="0 0 20 20"><path d="M3 9.5 10 4l7 5.5V16H3zM8 16v-5h4v5" /></svg>台账总览</a>
+                  <a href="#"><svg viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="12" rx="2" /><path d="M6 8h5M6 11h8" /></svg>实践表格</a>
+                  <a href="#"><svg viewBox="0 0 20 20"><rect x="2.5" y="4" width="9" height="8" rx="1" /><rect x="13" y="8" width="4.5" height="8" rx="1" /><path d="M11.5 9h1.5" /></svg>工作经历</a>
+                  <a href="#"><svg viewBox="0 0 20 20"><path d="M4 4h6l1 2h5v10H4z" /></svg>项目经历</a>
+                  <a href="#"><svg viewBox="0 0 20 20"><path d="m7 6-4 4 4 4M13 6l4 4-4 4M11 4 9 16" /></svg>技术实践</a>
+                  <a href="#"><svg viewBox="0 0 20 20"><path d="M10 3v14M3 10h14" /><circle cx="10" cy="10" r="4" /></svg>长期方向</a>
+                </nav>
+                <div class="sidebar-bottom">
+                  <span><i></i> Windows PC</span>
+                  <small>2023—2026 · 持续更新</small>
+                </div>
+              </aside>
+
+              <div class="app-main">
+                <div class="app-heading">
+                  <div>
+                    <small>PERSONAL PRACTICE LEDGER</small>
+                    <h2>我的实践台账</h2>
+                    <p>把问题、思考、实际动作和结果逐条写清楚。</p>
+                  </div>
+                  <div class="app-buttons" aria-hidden="true">
+                    <span>查看表格</span><b>打开简历</b>
+                  </div>
+                </div>
+
+                <div class="overview-card">
+                  <div class="overview-score">
+                    <span class="score-ring"><strong>21</strong></span>
+                    <div>
+                      <small>已记录实践条目</small>
+                      <strong>从设备到产品</strong>
+                      <p>覆盖 5 类实践场景</p>
+                    </div>
+                  </div>
+                  <div class="overview-metrics">
+                    <div><small>过程记录</small><strong>8 条</strong><span><i style="--bar: 84%"></i></span></div>
+                    <div><small>工作与项目</small><strong>3 段</strong><span><i style="--bar: 72%"></i></span></div>
+                    <div><small>长期方向</small><strong>7 个</strong><span><i style="--bar: 88%"></i></span></div>
+                  </div>
+                </div>
+
+                <div class="app-grid">
+                  <article class="device-panel" aria-hidden="true">
+                    <div class="panel-title">
+                      <div class="device-symbol"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="13" rx="2" /><path d="M8 21h8M12 18v3" /></svg></div>
+                      <div><small>当前设备</small><strong>Windows 台式机</strong></div>
+                      <span class="online-dot"></span>
+                    </div>
+                    <dl class="device-specs">
+                      <div><dt>处理器</dt><dd>i9-14900K</dd></div>
+                      <div><dt>内存</dt><dd>检测 · 速度</dd></div>
+                      <div><dt>存储</dt><dd>健康 · 速度</dd></div>
+                      <div><dt>测试</dt><dd>CPU / GPU / 稳定性</dd></div>
+                    </dl>
+                    <div class="device-tags"><span>压力测试</span><span>频率调校</span><span>健康检测</span></div>
+                  </article>
+
+                  <div class="app-card-stack">
+                    <article class="mini-app-card focus-app" aria-hidden="true">
+                      <div class="mini-card-head">
+                        <span class="mini-icon">F</span>
+                        <div><small>工作经历</small><strong>金融业务系统开发</strong></div>
+                        <span>↗</span>
+                      </div>
+                      <p>Java · SQL · 缺陷定位 · Git</p>
+                      <div class="mini-progress"><i></i></div>
+                    </article>
+                    <article class="mini-app-card data-app" aria-hidden="true">
+                      <div class="mini-card-head">
+                        <span class="mini-icon">
+                          <svg viewBox="0 0 24 24"><path d="M4 7h6l2 2h8v10H4z" /></svg>
+                        </span>
+                        <div><small>项目经历</small><strong>信息聚合项目</strong></div>
+                        <span>↗</span>
+                      </div>
+                      <p>Spring Boot · Elasticsearch · Vue 3</p>
+                      <div class="data-pills"><span>门面模式</span><span>适配器</span><span>3→1</span></div>
+                    </article>
+                  </div>
+                </div>
+
+                <div class="recent-panel" aria-hidden="true">
+                  <div class="recent-head"><strong>代表性经历与当前实践</strong><span>对应下方台账 →</span></div>
+                  <div class="recent-row">
+                    <span class="row-icon blue"><svg viewBox="0 0 20 20"><path d="M3 4h14v10H3zM7 17h6M10 14v3" /></svg></span>
+                    <div><strong>金融业务系统开发（匿名）</strong><small>功能开发 · 接口联调 · 缺陷定位 · 维护优化</small></div>
+                    <span class="row-tag">工作经历</span>
+                    <time>工作经历</time>
+                  </div>
+                  <div class="recent-row">
+                    <span class="row-icon green"><svg viewBox="0 0 20 20"><path d="M4 4h6l1 2h5v10H4z" /></svg></span>
+                    <div><strong>校园竞赛信息聚合平台</strong><small>门面模式合并请求 3→1 · ES IK 分词</small></div>
+                    <span class="row-tag">项目经历</span>
+                    <time>项目经历</time>
+                  </div>
+                  <div class="recent-row">
+                    <span class="row-icon purple"><svg viewBox="0 0 20 20"><path d="m7 6-4 4 4 4M13 6l4 4-4 4" /></svg></span>
+                    <div><strong>Windows 文件传输工具</strong><small>FTP · SMB · LocalSend · .NET Framework</small></div>
+                    <span class="row-tag">个人开发</span>
+                    <time>持续探索</time>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="product-caption"><span></span>界面内容对应本页的实践表格、工作项目与个人简历，不使用虚构的排名或成果数字</p>
+        </div>
+      </section>
+
+      <section class="features" id="features">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="section-eyebrow">我怎样解决一个问题</p>
+            <h2>先描述现场，再动手处理，<br />最后留下记录。</h2>
+            <p class="section-subtitle">下面的内容来自真实使用、工作项目和持续记录。每做一件事，我都会尽量留下问题、判断、动作、验证与结果。</p>
+          </header>
+
+          <div class="feature-row feature-row-one">
+            <div class="system-illustration reveal" aria-label="个人数字系统关系示意图">
+              <div class="illustration-glow" aria-hidden="true"></div>
+              <svg class="system-orbit" viewBox="0 0 520 520" aria-hidden="true">
+                <defs>
+                  <radialGradient id="coreGlow">
+                    <stop offset="0" stop-color="#66d9ff" stop-opacity=".9" />
+                    <stop offset="1" stop-color="#1677ff" stop-opacity=".08" />
+                  </radialGradient>
+                  <linearGradient id="orbitStroke" x1="0" y1="0" x2="1" y2="1">
+                    <stop stop-color="#5ce1ff" stop-opacity=".8" />
+                    <stop offset="1" stop-color="#3274ff" stop-opacity=".1" />
+                  </linearGradient>
+                </defs>
+                <circle cx="260" cy="260" r="190" class="orbit-path" />
+                <circle cx="260" cy="260" r="140" class="orbit-path orbit-path-inner" />
+                <ellipse cx="260" cy="260" rx="225" ry="92" class="orbit-path" />
+                <ellipse cx="260" cy="260" rx="225" ry="92" class="orbit-path" transform="rotate(60 260 260)" />
+                <ellipse cx="260" cy="260" rx="225" ry="92" class="orbit-path" transform="rotate(120 260 260)" />
+                <circle cx="260" cy="260" r="78" fill="url(#coreGlow)" />
+                <circle cx="260" cy="260" r="52" class="core-disc" />
+                <path d="M236 260h48M260 236v48" class="core-plus" />
+                <g class="orbit-nodes">
+                  <g transform="translate(260 70)">
+                    <circle r="24" /><path d="M-9-4h18v11h-18zM-4 10h8M0 7v3" />
+                  </g>
+                  <g transform="translate(423 169)">
+                    <rect x="-24" y="-24" width="48" height="48" rx="15" /><path d="M-12-4h8l3 3h10v8h-21z" />
+                  </g>
+                  <g transform="translate(423 351)">
+                    <rect x="-24" y="-24" width="48" height="48" rx="15" /><path d="m-8-6-6 6 6 6M8-6l6 6-6 6M3-8l-6 16" />
+                  </g>
+                  <g transform="translate(260 450)">
+                    <circle r="24" /><path d="M0-11v22M-11 0h22" /><circle r="6" />
+                  </g>
+                  <g transform="translate(97 351)">
+                    <rect x="-24" y="-24" width="48" height="48" rx="15" /><path d="M-10-8h9l3 3h8v11h-20z" />
+                  </g>
+                  <g transform="translate(97 169)">
+                    <rect x="-24" y="-24" width="48" height="48" rx="15" /><path d="M-10 4 0-7 10 4v6h-20zM-4 10V1h8v9" />
+                  </g>
+                </g>
+              </svg>
+              <div class="illustration-label label-a"><span>设备</span><small>稳定运行</small></div>
+              <div class="illustration-label label-b"><span>数据</span><small>自主可控</small></div>
+              <div class="illustration-label label-c"><span>工具</span><small>彼此协同</small></div>
+            </div>
+
+            <div class="feature-copy reveal">
+              <p class="feature-overline">01 / 看清问题</p>
+              <h3>先拆开现象，<br />再决定从哪里动手。</h3>
+              <p>电脑变慢、硬盘告急、鼠标点击过多、设备之间传不了大文件，我不会直接套一个工具，而是先确认问题发生在哪一层。</p>
+              <ul class="check-list">
+                <li><span>✓</span><div><strong>笔记本：先判断瓶颈</strong><small>结合使用需求评估硬件升级、清灰、系统安装与功能测试。</small></div></li>
+                <li><span>✓</span><div><strong>i9-14900K：用测试说话</strong><small>调校频率，进行 CPU / GPU 压力、系统稳定性、内存与硬盘检测。</small></div></li>
+                <li><span>✓</span><div><strong>重复点击：从人的负担出发</strong><small>因食指腱鞘炎，用 AutoHotkey 将高频鼠标操作改为键盘完成。</small></div></li>
+                <li><span>✓</span><div><strong>工具选择：看长期使用成本</strong><small>同时比较稳定、迁移、维护、数据位置和是否真正解决问题。</small></div></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="feature-row feature-row-two">
+            <div class="feature-copy reveal">
+              <p class="feature-overline">02 / 实际操作与记录</p>
+              <h3>AI 可以给建议，<br />判断和检查仍由我完成。</h3>
+              <p>清理 C 盘时，我用 AI 提示词辅助梳理目录、缓存、软件残留和用户配置，但先建立清单并确认回退方式，再迁移配置、清理缓存和逐项检查。</p>
+              <ul class="check-list check-list-compact">
+                <li><span>✓</span><div><strong>先盘点，不盲删</strong><small>区分缓存、安装目录、用户数据与软件配置。</small></div></li>
+                <li><span>✓</span><div><strong>先备份，再迁移</strong><small>关注软件配置、用户配置和可能影响登录或启动的文件。</small></div></li>
+                <li><span>✓</span><div><strong>清理后做回归检查</strong><small>确认常用软件能启动、配置仍有效、重要文件没有丢失。</small></div></li>
+              </ul>
+            </div>
+
+            <div class="focus-kit-window reveal" aria-label="Windows C盘清理与用户配置迁移记录">
+              <div class="kit-titlebar">
+                <div class="window-dots"><i></i><i></i><i></i></div>
+                <span>实践记录 — C 盘与用户配置迁移</span>
+                <b>•••</b>
+              </div>
+              <div class="kit-body">
+                <div class="kit-brand">
+                  <span>W</span>
+                  <div><strong>Windows 系统整理</strong><small>BACKUP · MIGRATE · CLEAN · CHECK</small></div>
+                  <i>过程记录</i>
+                </div>
+                <div class="kit-score">
+                  <div class="kit-ring"><strong>✓</strong><small>闭环</small></div>
+                  <div><small>本次任务原则</small><h4>先盘点，再迁移，最后清理</h4><p>重要配置与数据保留可回退路径</p></div>
+                </div>
+                <div class="kit-list">
+                  <div><span class="kit-check is-done">✓</span><div><strong>建立目录与软件清单</strong><small>识别安装位置、数据、缓存与残留</small></div><b>已核对</b></div>
+                  <div><span class="kit-check is-done">✓</span><div><strong>备份用户数据与关键配置</strong><small>为迁移和清理保留恢复路径</small></div><b>已核对</b></div>
+                  <div><span class="kit-check is-done">✓</span><div><strong>迁移软件配置与用户配置</strong><small>关注路径变化对启动和登录的影响</small></div><b>已执行</b></div>
+                  <div><span class="kit-check">!</span><div><strong>清理缓存并做回归检查</strong><small>确认软件、配置与重要文件仍可使用</small></div><b class="warn">逐项验证</b></div>
+                </div>
+                <div class="kit-footer"><span>记录方式：操作清单 + 问题日志 + 复查</span><button type="button" tabindex="-1">形成方法</button></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-row feature-row-three">
+            <div class="vault-illustration reveal" aria-label="可掌控的个人数据系统示意图">
+              <div class="vault-backdrop" aria-hidden="true"></div>
+              <div class="vault-device" aria-hidden="true">
+                <div class="vault-device-top">
+                  <span>DATA VAULT</span><i></i><i></i>
+                </div>
+                <div class="vault-center">
+                  <span class="vault-lock">
+                    <svg viewBox="0 0 48 48"><rect x="10" y="20" width="28" height="22" rx="6" /><path d="M16 20v-5a8 8 0 0 1 16 0v5M24 28v7" /></svg>
+                  </span>
+                  <strong>我的数据</strong>
+                  <small>可读 · 可迁移 · 可掌控</small>
+                </div>
+                <div class="vault-files">
+                  <span><i>MD</i><b>文档与笔记</b></span>
+                  <span><i>IMG</i><b>图片与附件</b></span>
+                  <span><i>GIT</i><b>代码与项目</b></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="feature-copy reveal">
+              <p class="feature-overline">03 / 沉淀成方法</p>
+              <h3>做完不是结束，<br />下次能复用才算留下经验。</h3>
+              <p>我把问题过程、工具比较、配置路径和踩过的坑写进 Obsidian 与 Markdown，再用 Git、脚本和加密同步把这些资料真正管起来。</p>
+              <ol class="step-list">
+                <li><span>1</span><div><strong>记录问题与判断依据</strong><small>写下现象、尝试过什么、为什么选择当前方案。</small></div></li>
+                <li><span>2</span><div><strong>整理可执行的步骤</strong><small>把有效操作沉淀为清单、脚本或自动化流程。</small></div></li>
+                <li><span>3</span><div><strong>用 Git 管理重要资料</strong><small>代码、文档和配置修改保留历史，支持选择性提交。</small></div></li>
+                <li><span>4</span><div><strong>验证迁移与恢复</strong><small>用 Cryptomator 加密、定期脚本双向同步并检查备份。</small></div></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="ledger" id="ledger">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="section-eyebrow">具体做过的事</p>
+            <h2>我的实践台账</h2>
+            <p class="section-subtitle">把“了解过”和“做过”分开写。下面记录真实问题、判断方式、实际操作与留下的结果，方便核对，也方便下次复用。</p>
+          </header>
+
+          <div class="ledger-shell reveal">
+            <div class="ledger-caption">
+              <div>
+                <span class="live-badge"><i></i> 9 条过程记录</span>
+                <p>覆盖设备、系统、数据、开发、自动化与 AI</p>
+              </div>
+              <small>横向滑动可查看完整表格</small>
+            </div>
+            <div class="table-scroll" tabindex="0" aria-label="个人实践台账，可横向滚动">
+              <table class="practice-table">
+                <thead>
+                  <tr>
+                    <th scope="col">编号与场景</th>
+                    <th scope="col">问题与我的思考</th>
+                    <th scope="col">实际做了什么</th>
+                    <th scope="col">结果与留下的记录</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row"><span>01</span><strong>台式机与性能调校</strong><small>硬件 · 稳定性</small></th>
+                    <td>自组台式机后，需要真正了解硬件配置和性能边界，不能只看“能开机、能运行”。</td>
+                    <td>围绕 i9-14900K 调整频率；进行 CPU / GPU 压力测试和系统稳定性测试；检测内存、硬盘性能与健康状态。</td>
+                    <td>形成从配置、调校、压测到健康检测的验证流程，用测试结果判断稳定性并记录异常。</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span>02</span><strong>C 盘清理与配置迁移</strong><small>Windows · 用户配置</small></th>
+                    <td>磁盘空间不足不只是删文件，软件配置、用户目录和缓存混在一起，盲目清理可能影响软件使用。</td>
+                    <td>用 AI 提示词辅助梳理目录与残留；先盘点，区分数据、缓存和配置；迁移软件与用户配置，再清理已确认的缓存。</td>
+                    <td>把清理变成“盘点、备份、迁移、清理、复查”的过程，并记录容易误删的位置和回归检查项。</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span>03</span><strong>笔记本问题定位与升级</strong><small>硬件 · 系统维护</small></th>
+                    <td>电脑运行缓慢或系统异常时，先区分是硬件性能、散热维护还是系统环境问题。</td>
+                    <td>结合使用需求评估硬件升级，尝试硬件选配、清灰、系统安装、功能测试与故障排查。</td>
+                    <td>把升级与维护放在同一套判断里，先定位再加配置，避免只靠“换更贵的硬件”解决问题。</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span>04</span><strong>键鼠操作与健康改善</strong><small>AutoHotkey · 效率</small></th>
+                    <td>长时间重复点击鼠标让食指负担明显，并出现腱鞘炎，需要减少高频鼠标操作。</td>
+                    <td>用 AutoHotkey 编写快捷脚本，把常用操作映射到键盘，逐步替换重复点击流程。</td>
+                    <td>保留个人快捷键脚本与使用习惯，让操作效率改善同时服务于身体负担的降低。</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span>05</span><strong>跨设备大文件流转</strong><small>传输 · Windows 工具</small></th>
+                    <td>手机、电脑和平板之间传输大文件时，不同系统、网络和使用场景下，没有一种方式始终最合适。</td>
+                    <td>实际比较 FTP、SMB、LocalSend、PairDrop；围绕 Windows 端需求，用 .NET Framework 独立开发文件传输工具。</td>
+                    <td>沉淀不同传输方式的使用场景比较，并把重复需求推进到自己的 Windows 工具开发。</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span>06</span><strong>个人资料与数据自主</strong><small>知识资产 · 同步备份</small></th>
+                    <td>笔记、项目资料、图片和附件分散在不同目录，既需要方便关联，也需要可迁移、可恢复。</td>
+                    <td>用 Obsidian、Markdown 与 Git 管理资料和附件关联；尝试 Cryptomator 加密、不同设备双向同步和定期执行脚本。</td>
+                    <td>建立以本地和开放格式为基础的个人资料系统，记录目录关系、同步方式、备份位置与恢复思路。</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span>07</span><strong>金融业务系统开发</strong><small>单位匿名 · 软件开发</small></th>
+                    <td>银行运营管理模块业务链路长，需要先理解代码、数据库记录和业务流程，再完成功能与缺陷处理。</td>
+                    <td>参与 Controller、Service、DAO 分层功能与接口开发，使用 Postman 联调；通过流水号、日志、Debug、SQL 定位缺陷；参与 SQL 批处理、Shell / BAT 脚本和 Git 协作。</td>
+                    <td>完成模块功能开发、联调、缺陷修改与测试验证；积累业务阅读、日志追踪、SQL 排查及上线前检查方法。</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span>08</span><strong>校园竞赛信息聚合平台</strong><small>项目匿名 · Spring Boot · 搜索</small></th>
+                    <td>多类竞赛信息分散，MySQL 模糊查询效果有限；既要减少前端请求，也要让新增数据源更容易接入。</td>
+                    <td>用门面模式聚合不同数据源；定义统一数据源接口与分页规范；用适配器模式接入新来源；引入 Elasticsearch、IK 分词，并对索引做动静分离。</td>
+                    <td>前端请求由 3 次减少为 1 次；新数据源通过适配器接入，减少原代码修改；高频变化字段留在数据库，降低索引同步成本。</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span>09</span><strong>自动化、本地模型与 AI 工具</strong><small>脚本 · Workflow · LLM</small></th>
+                    <td>重复的系统操作、模型配置和工具调用如果只靠手工执行，难以复用，也不容易检查每一步。</td>
+                    <td>编写 PowerShell、BAT、Shell 脚本，探索 n8n 与 Docker 流程；配置 Codex、DSH、DeepSeek API、模型切换和执行参数；了解自然语言处理与本地大模型部署。</td>
+                    <td>把重复任务整理为脚本或流程，记录环境与参数配置；让 AI 参与分析、生成与排查，同时保留人工检查和最终判断。</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="practice-areas" id="scope">
+        <div class="container">
+          <header class="section-head section-head-center reveal">
+            <p class="section-eyebrow">我在持续实践</p>
+            <h2>四个相互关联的方向</h2>
+            <p class="section-subtitle">它们不是彼此孤立的技能，而是一套从设备、数据到工具和产品的完整体验。</p>
+          </header>
+          <div class="area-grid">
+            <article class="area-item reveal">
+              <span class="area-icon blue"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2" /><path d="M8 21h8M12 18v3" /></svg></span>
+              <strong>设备与系统</strong>
+              <p>硬件配置、性能调校、压力测试、Windows 维护与脚本提效。</p>
+              <small>自组机 · i9-14900K · AutoHotkey</small>
+            </article>
+            <article class="area-item reveal">
+              <span class="area-icon cyan"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="10" height="9" rx="1.5" /><rect x="15" y="9" width="6.5" height="10" rx="1.5" /><path d="M12.5 11h2.5" /></svg></span>
+              <strong>协作与数据</strong>
+              <p>跨设备传输、远程控制、图片整理、加密、同步与备份。</p>
+              <small>LocalSend · SMB · Cryptomator · Obsidian</small>
+            </article>
+            <article class="area-item reveal">
+              <span class="area-icon violet"><svg viewBox="0 0 24 24"><path d="m8 6-5 6 5 6M16 6l5 6-5 6M14 4l-4 16" /></svg></span>
+              <strong>自动化与开发</strong>
+              <p>脚本、可视化工作流、多种开发环境与 AI 辅助开发。</p>
+              <small>PowerShell · n8n · Docker · Python · .NET</small>
+            </article>
+            <article class="area-item reveal">
+              <span class="area-icon orange"><svg viewBox="0 0 24 24"><path d="M12 3 3.5 8v8l8.5 5 8.5-5V8L12 3Z" /><path d="m3.5 8 8.5 5 8.5-5M12 13v8" /></svg></span>
+              <strong>产品与体验</strong>
+              <p>从日常麻烦定义功能，关注界面、流程、设备协同与智能生活。</p>
+              <small>FocusKit · Figma · Home Assistant · 米家</small>
+            </article>
+          </div>
+
+          <div class="tool-index reveal">
+            <div class="tool-index-head">
+              <div><span>PRACTICE INDEX</span><h3>24 项探索与实践索引</h3></div>
+              <p>这里记录实际接触和做过的内容，不把“了解过”写成“精通”。</p>
+            </div>
+            <div class="table-scroll" tabindex="0" aria-label="24 项探索与实践索引，可横向滚动">
+              <table class="index-table">
+                <thead>
+                  <tr><th scope="col">领域</th><th scope="col">实际探索与实践</th><th scope="col">涉及软件 / 工具</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row"><span>01</span><div><strong>设备与系统</strong><small>维护 · 调校 · 效率</small></div></th>
+                    <td>
+                      <ul>
+                        <li><strong>笔记本定位与升级</strong>：运行缓慢、系统异常定位，评估升级。</li>
+                        <li><strong>自组台式机</strong>：硬件选配、组装与系统了解。</li>
+                        <li><strong>i9-14900K 调校</strong>：频率调整、系统稳定性、CPU / GPU 压力、内存硬盘检测。</li>
+                        <li><strong>C 盘与配置迁移</strong>：借助 AI 提示词盘点目录、迁移用户与软件配置、清理缓存。</li>
+                        <li><strong>系统维护与软件管理</strong>：磁盘空间、残留、权限、安装路径、版本与环境。</li>
+                        <li><strong>网络代理</strong>：软件代理、规则分流、直连与连接方式研究。</li>
+                      </ul>
+                    </td>
+                    <td><div class="tool-cloud"><span>Windows</span><span>PowerShell</span><span>AutoHotkey</span><span>Docker</span><span>便携软件</span><span>Clash Verge</span></div></td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span>02</span><div><strong>协作与数据</strong><small>传输 · 资料 · 自主管理</small></div></th>
+                    <td>
+                      <ul>
+                        <li><strong>设备间大数据传输</strong>：手机、电脑、平板之间的文件传输与共享。</li>
+                        <li><strong>图片管理</strong>：图片管理软件调研、比较与选型。</li>
+                        <li><strong>文件加密与保存</strong>：加密软件搭建、加密文件管理。</li>
+                        <li><strong>双向同步</strong>：不同设备间双向同步与定期脚本。</li>
+                        <li><strong>远程控制</strong>：平板、手机远程控制 Windows 电脑。</li>
+                        <li><strong>文档与知识资产</strong>：Obsidian 知识库、Markdown、附件关联与跨目录迁移。</li>
+                        <li><strong>智能化设备</strong>：米家跨设备访问、Home Assistant 与树莓派研究。</li>
+                      </ul>
+                    </td>
+                    <td><div class="tool-cloud"><span>FTP</span><span>SMB</span><span>LocalSend</span><span>PairDrop</span><span>digiKam</span><span>Cryptomator</span><span>RustDesk</span><span>HopToDesk</span><span>Obsidian</span><span>米家</span><span>Home Assistant</span></div></td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span>03</span><div><strong>自动化与开发</strong><small>脚本 · 软件 · AI</small></div></th>
+                    <td>
+                      <ul>
+                        <li><strong>自动化工作流</strong>：可视化流程设计、节点连接与任务部署。</li>
+                        <li><strong>自动化脚本</strong>：Windows 系统操作、部署与批处理。</li>
+                        <li><strong>开发环境管理</strong>：多语言环境安装与配置。</li>
+                        <li><strong>版本控制</strong>：本地代码管理、选择性提交与远程同步。</li>
+                        <li><strong>个人软件开发</strong>：独立开发 Windows 文件传输工具。</li>
+                        <li><strong>AI 辅助开发与配置</strong>：代码生成、项目分析、模型切换、API 与执行参数。</li>
+                        <li><strong>本地大模型</strong>：自然语言处理与本地模型部署、使用探索。</li>
+                      </ul>
+                    </td>
+                    <td><div class="tool-cloud"><span>BAT</span><span>Shell</span><span>PowerShell</span><span>n8n</span><span>Docker</span><span>Python</span><span>Node.js</span><span>Java</span><span>.NET</span><span>Git / GitHub</span><span>Codex</span><span>DeepSeek API</span></div></td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span>04</span><div><strong>产品与体验</strong><small>构想 · 交互 · 设备协同</small></div></th>
+                    <td>
+                      <ul>
+                        <li><strong>电脑管理平台</strong>：从安装、环境、文件与迁移问题出发构想 FocusKit。</li>
+                        <li><strong>模块化工具与可视化搭建</strong>：探索 VisualBuilder 的界面与交互逻辑。</li>
+                        <li><strong>UI / UX 探索</strong>：软件界面、交互流程、功能布局与用户体验。</li>
+                        <li><strong>硬件与设备协作</strong>：Windows PC、华为 MatePad、小米设备及外设研究。</li>
+                      </ul>
+                    </td>
+                    <td><div class="tool-cloud"><span>FocusKit</span><span>VisualBuilder</span><span>Figma</span><span>原型设计工具</span><span>Windows PC</span><span>华为 MatePad</span><span>小米设备</span></div></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="work" id="work">
+        <div class="container">
+          <header class="section-head work-head reveal">
+            <div>
+              <p class="section-eyebrow">工作与项目</p>
+              <h2>从工作项目到个人实践，<br />每一段都有具体动作。</h2>
+            </div>
+            <p>这里区分真实工作、学校项目、个人开发与产品构想，不用概念代替行动，也不把设想写成成果。</p>
+          </header>
+
+          <div class="case-grid">
+            <article class="case-card reveal">
+              <div class="case-visual case-bank">
+                <div class="bank-window" aria-hidden="true">
+                  <div class="bank-top"><i></i><i></i><i></i><span>运营管理模块</span></div>
+                  <div class="bank-body">
+                    <div class="bank-nav"><b>J</b><i></i><i></i><i></i><i></i></div>
+                    <div class="bank-code">
+                      <small>Controller → Service → DAO</small>
+                      <span><i></i><i></i><i></i></span>
+                      <span><i></i><i></i></span>
+                      <span><i></i><i></i><i></i></span>
+                      <em>SQL · Postman · Debug · Git</em>
+                    </div>
+                  </div>
+                </div>
+                <span class="case-number">01</span>
+              </div>
+              <div class="case-copy">
+                <span class="case-meta">工作经历 · 单位与时间已匿名化</span>
+                <h3>金融业务系统开发</h3>
+                <p>参与运营管理模块的分层功能与接口开发，使用日志、业务流水号、Debug 和 SQL 定位缺陷，也参与批处理脚本与上线维护。</p>
+                <div class="case-tags"><span>Java</span><span>SQL</span><span>Postman</span><span>Git</span></div>
+              </div>
+            </article>
+
+            <article class="case-card reveal">
+              <div class="case-visual case-search">
+                <div class="search-flow" aria-hidden="true">
+                  <div class="search-sources"><span>来源 A</span><span>来源 B</span><span>来源 C</span></div>
+                  <i>→</i>
+                  <div class="search-facade"><small>FACADE</small><strong>门面</strong></div>
+                  <i>→</i>
+                  <div class="search-client"><small>VUE 3</small><strong>前端</strong></div>
+                </div>
+                <em class="request-change">3 次请求 <i>→</i> 1 次请求</em>
+                <span class="case-number">02</span>
+              </div>
+              <div class="case-copy">
+                <span class="case-meta">项目经历 · 项目名称与时间已匿名化</span>
+                <h3>多数据源统一搜索与检索</h3>
+                <p>用门面模式合并多源搜索结果，以适配器模式扩展数据源，并通过 Elasticsearch、IK 分词与动静分离改善检索。</p>
+                <div class="case-tags"><span>3→1</span><span>门面模式</span><span>适配器</span><span>Elasticsearch</span></div>
+              </div>
+            </article>
+
+            <article class="case-card reveal">
+              <div class="case-visual case-transfer">
+                <div class="transfer-devices" aria-hidden="true">
+                  <span class="case-pc"><i></i></span>
+                  <span class="case-route"><i></i><i></i><i></i><b>→</b></span>
+                  <span class="case-tablet"><i></i></span>
+                </div>
+                <span class="case-number">03</span>
+              </div>
+              <div class="case-copy">
+                <span class="case-meta">个人软件开发 · Windows 文件传输工具</span>
+                <h3>把传输需求做成自己的工具</h3>
+                <p>比较 FTP、SMB、LocalSend 与 PairDrop 的使用体验，围绕手机、电脑、平板需求，用 .NET Framework 开展 Windows 端开发。</p>
+                <div class="case-tags"><span>.NET Framework</span><span>跨设备</span><span>技术选型</span></div>
+              </div>
+            </article>
+
+            <article class="case-card reveal">
+              <div class="case-visual case-focus">
+                <div class="case-window focus-case-window" aria-hidden="true">
+                  <div><i></i><i></i><i></i><span>FocusKit / VisualBuilder</span></div>
+                  <section>
+                    <span class="case-f-mark">F</span>
+                    <strong>产品构想</strong>
+                    <small>明确标注为构想，不写成已交付产品</small>
+                  </section>
+                </div>
+                <span class="case-number">04</span>
+              </div>
+              <div class="case-copy">
+                <span class="case-meta">产品构想 · FocusKit &amp; VisualBuilder</span>
+                <h3>把反复出现的问题写成产品方案</h3>
+                <p>从电脑环境管理、模块化工具和可视化搭建需求出发，用 Figma 与原型设计工具梳理界面、流程和功能边界。</p>
+                <div class="case-tags"><span>概念探索</span><span>Figma</span><span>UI / UX</span></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="other-work reveal">
+            <span>简历中的其他经历</span>
+            <p>徒步活动组织与运营 2025—2026</p>
+            <i>·</i>
+            <p>摄影与影像记录</p>
+            <i>·</i>
+            <p>个人接单与技术服务</p>
+            <i>·</i>
+            <p>不同服务行业兼职与团队协作</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="numbers">
+        <div class="container">
+          <header class="section-head section-head-center reveal">
+            <p class="section-eyebrow">记录范围</p>
+            <h2>做过什么，可以逐项核对</h2>
+            <p class="section-subtitle">这些数字来自本页的实践台账、探索索引和简历经历，不使用平台排名、虚构成效或无法验证的结果。</p>
+          </header>
+          <div class="numbers-grid reveal">
+            <div><strong>24<sup>项</sup></strong><span>探索与实践索引</span><small>设备 / 数据 / 开发 / 产品</small></div>
+            <div><strong>30<sup>+</sup></strong><span>工具与平台</span><small>选择、组合并进入真实使用</small></div>
+            <div><strong>9</strong><span>条过程记录</span><small>写清问题、思考、动作与结果</small></div>
+            <div><strong>7</strong><span>个长期方向</span><small>持续关注并准备继续深入</small></div>
+          </div>
+          <div class="numbers-extra reveal">
+            <span>Java</span><i>·</i><span>Spring Boot</span><i>·</i><span>MySQL</span><i>·</i><span>Elasticsearch</span><i>·</i>
+            <span>Vue 3</span><i>·</i><span>.NET Framework</span><i>·</i><span>Obsidian</span><i>·</i><span>Home Assistant</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="directions" id="directions">
+        <div class="container">
+          <header class="section-head work-head reveal">
+            <div>
+              <p class="section-eyebrow">接下来</p>
+              <h2>正在把这些问题，<br />研究得更深。</h2>
+            </div>
+            <p>它们共同指向一种更理想的数字生活：自主、自然、高效，并且始终保留人的判断。</p>
+          </header>
+          <div class="direction-grid">
+            <article class="direction-card reveal"><span>01</span><div><h3>个人数字环境迁移</h3><p>把软件、配置、文件、快捷键和使用习惯迁移到不同设备。</p></div><i>↗</i></article>
+            <article class="direction-card reveal"><span>02</span><div><h3>个人知识管理</h3><p>让文档、图片、代码和 AI 能共同利用个人资料。</p></div><i>↗</i></article>
+            <article class="direction-card reveal"><span>03</span><div><h3>本地化工具体系</h3><p>减少重复安装，持续考虑便携软件、Docker 和自主目录管理。</p></div><i>↗</i></article>
+            <article class="direction-card reveal"><span>04</span><div><h3>数据自主管理</h3><p>围绕加密存储、双向同步、本地保存和备份建立可控流程。</p></div><i>↗</i></article>
+            <article class="direction-card reveal"><span>05</span><div><h3>AI Agent</h3><p>探索 AI 分析、工具调用、任务执行与人工审核之间的边界。</p></div><i>↗</i></article>
+            <article class="direction-card reveal"><span>06</span><div><h3>多工具协作</h3><p>把 Obsidian、Git、AI 与自动化工具连接成实际可用的工作流。</p></div><i>↗</i></article>
+            <article class="direction-card reveal"><span>07</span><div><h3>智能化生活</h3><p>让电脑、手机、平板和智能家居设备更自然地协同。</p></div><i>↗</i></article>
+            <article class="direction-card direction-feature reveal"><span>08</span><div><h3>个人产品建设</h3><p>把日常反复遇到的问题转化为软件功能、交互流程和产品方案，并用原型、表格和记录持续验证。</p></div><i>↗</i></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="resume-section" id="resume">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="section-eyebrow">匿名简历与下载</p>
+            <h2>表格看过程，简历看能力。</h2>
+            <p class="section-subtitle">左边是匿名简历预览，右边是下载入口。姓名、联系方式、学校、单位、具体项目名称和精确任职时间均已移除。</p>
+          </header>
+
+          <div class="resume-combo">
+            <a class="resume-preview reveal" href="./resume.html" aria-label="打开匿名版个人简历">
+              <div class="resume-paper">
+                <div class="paper-head">
+                  <div>
+                    <small>ANONYMIZED RESUME · 2026</small>
+                    <h3>个人实践者</h3>
+                    <p>软件开发工程师 · 技术实践者</p>
+                  </div>
+                  <span class="paper-mark">P</span>
+                </div>
+                <div class="paper-contact">
+                  <span>匿名版</span><i></i><span>无联系方式</span><i></i><span>无学校与单位名称</span>
+                </div>
+                <div class="paper-section">
+                  <h4>教育背景</h4>
+                  <div class="paper-row">
+                    <strong>全日制本科 · 智能科学相关专业方向</strong>
+                    <time>2020—2024</time>
+                    <p>英语 CET-4 · 学校名称与更细的专业信息已隐去</p>
+                  </div>
+                </div>
+                <div class="paper-section">
+                  <h4>工作经历</h4>
+                  <div class="paper-row">
+                    <strong>金融业务系统开发 · 软件开发工程师</strong>
+                    <time>单位与时间已匿名化</time>
+                    <p>参与运营管理相关模块的功能、接口、缺陷定位与维护优化；涉及 Controller / Service / DAO、SQL、Postman、Shell / BAT 与 Git。</p>
+                  </div>
+                </div>
+                <div class="paper-section">
+                  <h4>项目经历</h4>
+                  <div class="paper-row">
+                    <strong>校园竞赛信息聚合平台 · 产品开发</strong>
+                    <time>项目名称与时间已匿名化</time>
+                    <p>以门面模式聚合多数据源，将前端请求由 3 次减少为 1 次；用适配器模式扩展数据源，引入 Elasticsearch、IK 分词和动静分离策略。</p>
+                  </div>
+                </div>
+                <div class="paper-section paper-practice">
+                  <h4>技术实践摘要</h4>
+                  <div class="paper-grid">
+                    <span><b>设备与系统</b>自组台式机、i9-14900K 调校与测试、笔记本维护、Windows 配置迁移</span>
+                    <span><b>自动化与 AI</b>AutoHotkey、PowerShell / BAT、n8n、Docker、Codex 与本地模型部署</span>
+                    <span><b>数据与协作</b>Obsidian、Git、Cryptomator、跨设备同步、LocalSend 与远程控制</span>
+                    <span><b>开发与产品</b>Java / SQL、.NET Framework、FocusKit、VisualBuilder 与 UI / UX</span>
+                  </div>
+                </div>
+                <span class="paper-open">点击查看完整在线简历 ↗</span>
+              </div>
+            </a>
+
+            <aside class="resume-info reveal">
+              <div class="resume-download-card">
+                <div class="download-card-top">
+                  <span class="pdf-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7zM14 3v5h5M10 13h5M10 16h5" /></svg>
+                  </span>
+                  <div><small>匿名简历 · PDF</small><strong>可离线保存与打印</strong></div>
+                </div>
+                <h3>匿名版个人简历</h3>
+                <p>完整保留教育层次、工作内容、项目方法、技术实践与专业技能，同时移除直接身份信息与可组合识别的具体名称。</p>
+                <div class="resume-actions">
+                  <a class="button button-primary" href="./assets/personal-resume-anonymized.pdf" download>
+                    下载匿名简历 PDF
+                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9M6.5 8.5 10 12l3.5-3.5M4 15.5h12" /></svg>
+                  </a>
+                  <a class="button button-outline" href="./resume.html">在线预览</a>
+                </div>
+              </div>
+
+              <div class="resume-facts" role="table" aria-label="匿名简历核心信息">
+                <div role="row"><span role="rowheader">展示身份</span><p role="cell">个人实践者（匿名）</p></div>
+                <div role="row"><span role="rowheader">教育层次</span><p role="cell">全日制本科 · 智能科学相关专业方向 · 2020—2024</p></div>
+                <div role="row"><span role="rowheader">工作经历</span><p role="cell">金融业务系统开发 · 单位与任职时间已隐去</p></div>
+                <div role="row"><span role="rowheader">项目经历</span><p role="cell">校园竞赛信息聚合平台 · 项目名称与时间已隐去</p></div>
+                <div role="row"><span role="rowheader">个人实践</span><p role="cell">设备系统、跨设备数据、自动化、AI 工具与个人产品</p></div>
+                <div role="row"><span role="rowheader">联系方式</span><p role="cell">未公开。请通过招聘平台或站内私信进一步沟通。</p></div>
+              </div>
+            </aside>
+          </div>
+
+          <div class="privacy-note reveal" id="privacy">
+            <span class="privacy-shield" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.6 2.8 7.9 7 10 4.2-2.1 7-5.4 7-10V6l-7-3Z" /><path d="m9 12 2 2 4-4" /></svg>
+            </span>
+            <div><strong>隐私说明</strong><p>本网站及下载文件已移除姓名、手机号、邮箱、所在地、学校名称、单位名称、具体项目名称与精确任职时间。学校、单位和项目只保留匿名化类别，避免通过组合信息识别真实身份。</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="container">
+          <div class="about-panel">
+            <div class="about-copy reveal">
+              <p class="section-eyebrow">关于我</p>
+              <h2>我喜欢折腾工具，<br />但不是为了折腾。</h2>
+              <p class="about-lead">我喜欢把电脑和数字工具调整到顺手，也喜欢研究新的软硬件如何真正进入日常。</p>
+              <p>
+                对我而言，技术实践的价值不在于装过多少软件，而在于解决一个真实的小问题：电脑稳定一点，文件传得省心一点，重要资料更容易掌控，或者把重复操作变成一次点击。
+              </p>
+              <p>
+                我享受从问题到方案的完整过程，也愿意持续记录、比较和修正。面对 AI
+                与新工具，我保持好奇，同时重视验证、取舍和人的最终判断。
+              </p>
+              <div class="beyond-tech">
+                <span><strong>徒步组织</strong>2025—2026 参与路线、人员、装备、安全与影像记录</span>
+                <span><strong>技术服务</strong>根据实际需求编写小工具、脚本并支持电脑与设备</span>
+                <span><strong>兼职协作</strong>适应不同服务流程、岗位要求与团队沟通方式</span>
+              </div>
+            </div>
+            <aside class="principles reveal">
+              <p>我的工作原则</p>
+              <ol>
+                <li><span>1</span><div><strong>先理解问题</strong><small>先描述现象、限制和目标。</small></div></li>
+                <li><span>2</span><div><strong>用验证代替猜测</strong><small>用测试、日志和实际体验判断。</small></div></li>
+                <li><span>3</span><div><strong>适合比先进重要</strong><small>兼顾稳定、可控与维护成本。</small></div></li>
+                <li><span>4</span><div><strong>把经验留给下次</strong><small>记录方法，写成脚本或工具。</small></div></li>
+              </ol>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-cta">
+        <div class="container">
+          <div class="cta-card reveal">
+            <div>
+              <p>完整个人简介</p>
+              <h2>想进一步了解我的技术实践？</h2>
+              <span>下载一份排版清晰的 PDF，离线阅读全部经历、能力与关注方向。</span>
+            </div>
+            <a class="button button-primary" href="./assets/personal-resume-anonymized.pdf" download>
+              下载匿名简历
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9M6.5 8.5 10 12l3.5-3.5M4 15.5h12" /></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div>
+          <a class="brand" href="#top" aria-label="返回首页">
+            <span class="brand-logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span class="brand-name">实践档案</span>
+          </a>
+          <p>从真实问题出发，把工具连成系统。</p>
+        </div>
+        <nav aria-label="页脚导航">
+          <a href="#features">实践记录</a><a href="#work">工作与项目</a><a href="#scope">实践索引</a><a href="#resume">在线简历</a><a href="#about">关于我</a>
+        </nav>
+        <div class="footer-bottom">
+          <span>© <span data-year>2026</span> Personal Practice Archive</span>
+          <span>纯静态网站 · 无追踪 · 可离线阅读</span>
+          <a href="#top">返回顶部 ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

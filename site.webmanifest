@@ -1,0 +1,16 @@
+{
+  "name": "个人技术实践档案",
+  "short_name": "实践档案",
+  "description": "跨设备协作、自动化、数据自主、AI 工具与个人产品实践档案。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f5f7",
+  "theme_color": "#f5f5f7",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
